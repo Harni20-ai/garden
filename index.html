@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium Flower Pot & Gardening Supplies Store. Elevate your space with our curated collection of indoor and outdoor planters.">
+  <title>Home - Premium Gardening Supplies</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo-container">
+        <img src="images/logo.png" alt="Brand Logo">
+        <span>Flora & Clay</span>
+      </a>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="#" class="nav-link active">Home</a>
+            <div class="dropdown-menu">
+              <a href="index.html" class="dropdown-item">Home 1</a>
+              <a href="index2.html" class="dropdown-item">Home 2</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="categories.html" class="nav-link">Categories</a></li>
+          <li class="nav-item"><a href="plant-care.html" class="nav-link">Plant Care</a></li>
+          <li class="nav-item"><a href="seasonal-guide.html" class="nav-link">Seasonal Guide</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-toggles">
+          <button id="themeToggle" class="toggle-btn" aria-label="Toggle Dark/Light Mode">Theme</button>
+          <button id="dirToggle" class="toggle-btn" aria-label="Toggle RTL/LTR">LTR</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO SPLIT-SCREEN -->
+    <section class="hero-split">
+      <div class="hero-content">
+        <h1>Cultivate Your<br>Inner Sanctuary</h1>
+        <p>Discover our premium collection of artisanal flower pots and sustainable gardening essentials designed to breathe life into your home.</p>
+        <div>
+          <a href="shop.html" class="btn-primary">Shop Collection</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="images/home_hero.png" alt="Modern living room with large white ceramic indoor planters">
+      </div>
+    </section>
+
+    <!-- SECTION 2: BENTO GRID CATEGORIES -->
+    <section class="bento-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop by Category</h2>
+          <p>Hand-selected items for every type of gardener.</p>
+        </div>
+        <div class="bento-grid">
+          <a href="categories.html" class="bento-card bento-large">
+            <img src="images/home_cat_clay.png" alt="Premium Terracotta Clay Pots">
+            <div class="bento-overlay">
+              <h3>Ceramic & Clay Pots</h3>
+            </div>
+          </a>
+          <a href="categories.html" class="bento-card bento-medium">
+            <img src="images/home_cat_hanging.png" alt="Hanging Macrame Planters">
+            <div class="bento-overlay">
+              <h3>Hanging Planters</h3>
+            </div>
+          </a>
+          <a href="categories.html" class="bento-card bento-small">
+            <img src="images/home_cat_tools.png" alt="High-quality gardening tools">
+            <div class="bento-overlay">
+              <h3>Gardening Tools</h3>
+            </div>
+          </a>
+          <a href="categories.html" class="bento-card bento-small">
+            <img src="images/home_eco.png" alt="Organic Soil & Packaging">
+            <div class="bento-overlay">
+              <h3>Soil & Fertilisers</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: HORIZONTAL CAROUSEL (NEW ARRIVALS) -->
+    <section class="carousel-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>New Arrivals</h2>
+        </div>
+        <div class="carousel-wrapper">
+          <div class="carousel-item">
+            <img src="images/home_new_arrivals.png" alt="Stylish Concrete Pot">
+            <h4>Concrete Fluted Planter</h4>
+            <span class="price">$85.00</span>
+            <a href="shop.html" class="btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Add to Cart</a>
+          </div>
+          <div class="carousel-item">
+            <img src="images/shop-gloves.svg" alt="Leather Gloves">
+            <h4>Leather Garden Gloves</h4>
+            <span class="price">$28.00</span>
+            <a href="shop.html" class="btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Add to Cart</a>
+          </div>
+          <div class="carousel-item">
+            <img src="images/shop-wateringcan.svg" alt="Watering Can">
+            <h4>Copper Watering Can</h4>
+            <span class="price">$45.00</span>
+            <a href="shop.html" class="btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Add to Cart</a>
+          </div>
+          <div class="carousel-item">
+            <img src="images/shop-trowel.svg" alt="Pruning Shears">
+            <h4>Carbon Steel Pruners</h4>
+            <span class="price">$55.00</span>
+            <a href="shop.html" class="btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CIRCULAR FEATURE (WHY CHOOSE US) -->
+    <section class="circular-feature-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose Flora & Clay</h2>
+        </div>
+        <div class="circular-container">
+          <div class="circle-item">
+            <div class="circle-img-wrapper">
+              <img src="images/photo-banner-blog-sustainable-packaging.jpg" alt="Eco Packaging">
+            </div>
+            <h4>Eco-Friendly Materials</h4>
+          </div>
+          <div class="circle-item">
+            <div class="circle-img-wrapper">
+              <img src="images/shop-plantfood.svg" alt="Quality Craftsmanship">
+            </div>
+            <h4>Premium Quality</h4>
+          </div>
+          <div class="circle-item">
+            <div class="circle-img-wrapper">
+              <img src="images/about_story.png" alt="Expert Advice">
+            </div>
+            <h4>Expert Gardening Advice</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TESTIMONIALS GRID -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Gardeners Say</h2>
+        </div>
+        <div class="testi-grid">
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"The ceramic pots completely transformed my living room. The quality is unmatched and they arrived perfectly packaged."</p>
+            <div class="testi-author">
+              <img src="images/home_testimonial.png" alt="Customer Portrait">
+              <div class="author-info">
+                <h5>Sarah Jenkins</h5>
+                <span>Portland, OR</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"I ordered the bulk soil and some gardening tools. Everything feels premium. Truly a one-stop shop for plant lovers."</p>
+            <div class="testi-author">
+              <img src="images/about_team1.png" alt="Customer Portrait">
+              <div class="author-info">
+                <h5>Michael T.</h5>
+                <span>Austin, TX</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Beautiful designs and sustainable packaging. I highly recommend Flora & Clay to anyone looking to elevate their garden."</p>
+            <div class="testi-author">
+              <img src="images/about_team2.png" alt="Customer Portrait">
+              <div class="author-info">
+                <h5>Elena Rodriguez</h5>
+                <span>Miami, FL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-btn-wrapper">
+          <a href="#" class="btn-primary">View More Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: BULK ORDER ENQUIRY -->
+    <section class="bulk-order-section">
+      <div class="container">
+        <div class="bulk-container">
+          <div class="bulk-bg-icon"></div>
+          <div class="bulk-content">
+            <h2>Landscaper or Commercial Buyer?</h2>
+            <p>We provide bulk pricing for large landscaping projects, commercial spaces, and garden centers. Get in touch for a custom quote.</p>
+            <a href="contact.html" class="btn-secondary">Request Bulk Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="logo-container" style="color: var(--bg-color); margin-bottom: 1rem;">
+          <img src="images/logo.png" alt="Brand Logo" style="filter: brightness(0) invert(1);">
+          <span>Flora & Clay</span>
+        </a>
+        <p style="opacity: 0.8; font-size: 0.95rem;">Premium gardening supplies and elegant planters for modern living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="categories.html">Flower Pots</a></li>
+          <li><a href="categories.html">Gardening Tools</a></li>
+          <li><a href="categories.html">Soil & Compost</a></li>
+          <li><a href="categories.html">Seeds & Fertilisers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Flora & Clay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

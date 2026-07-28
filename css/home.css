@@ -1,0 +1,380 @@
+/* HOME PAGE SPECIFIC STYLES */
+
+/* Section 1: Split-screen Hero */
+.hero-split {
+  display: flex;
+  min-height: 80vh;
+  align-items: stretch;
+  background-color: var(--card-bg);
+}
+
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 10%;
+}
+
+.hero-content h1 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 1.1;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.9;
+  max-width: 450px;
+}
+
+.hero-image-wrapper {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+@media (max-width: 768px) {
+  .hero-split {
+    flex-direction: column;
+    min-height: auto;
+  }
+  .hero-image-wrapper {
+    min-height: 300px;
+  }
+}
+
+/* Section 2: Bento Grid Categories */
+.bento-section {
+  padding: var(--section-padding);
+  background-color: var(--bg-color);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 250px);
+  gap: 1.5rem;
+}
+
+.bento-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  background-color: var(--card-bg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bento-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.bento-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  color: #fff;
+  z-index: 2;
+}
+
+.bento-overlay h3 {
+  color: #fff;
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.bento-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.bento-card:hover img {
+  transform: scale(1.05);
+}
+
+.bento-large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.bento-medium {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+.bento-small {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+@media (max-width: 900px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+  .bento-large, .bento-medium, .bento-small {
+    grid-column: span 2;
+    grid-row: auto;
+    height: 300px;
+  }
+}
+
+/* Section 3: Horizontal Carousel (New Arrivals) */
+.carousel-section {
+  padding: var(--section-padding);
+  background-color: var(--card-bg);
+  overflow: hidden;
+}
+
+.carousel-wrapper {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding-bottom: 2rem;
+  scrollbar-width: none; /* Firefox */
+}
+.carousel-wrapper::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+.carousel-item {
+  min-width: 300px;
+  flex: 0 0 auto;
+  background-color: var(--bg-color);
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+.carousel-item:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.carousel-item img {
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  height: 250px;
+  object-fit: cover;
+}
+
+.carousel-item h4 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.carousel-item .price {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+/* Section 4: Circular Feature (Why Choose Us) */
+.circular-feature-section {
+  padding: var(--section-padding);
+  background-color: var(--secondary);
+  color: var(--bg-color);
+  text-align: center;
+}
+
+.circular-feature-section .section-header h2 {
+  color: var(--bg-color);
+}
+
+.circular-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.circle-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 200px;
+}
+
+.circle-img-wrapper {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--bg-color);
+  margin-bottom: 1.5rem;
+}
+
+.circle-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.circle-item h4 {
+  color: var(--bg-color);
+  font-size: 1.1rem;
+}
+
+/* Section 5: Testimonials Grid */
+.testimonials-section {
+  padding: var(--section-padding);
+  background-color: var(--bg-color);
+}
+
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.testi-card {
+  background-color: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: 15px;
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.stars {
+  color: #fbbf24;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.testi-text {
+  font-style: italic;
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+}
+
+.testi-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.testi-author img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-info h5 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 700;
+}
+.author-info span {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.testi-btn-wrapper {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+/* Section 6: Bulk Order (Card Offset Layout) */
+.bulk-order-section {
+  padding: var(--section-padding);
+  background-color: var(--card-bg);
+  position: relative;
+}
+
+.bulk-container {
+  background-color: var(--primary);
+  color: var(--bg-color);
+  border-radius: 30px;
+  padding: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  overflow: hidden;
+  position: relative;
+}
+
+.bulk-content {
+  max-width: 500px;
+  z-index: 2;
+}
+
+.bulk-content h2 {
+  color: var(--bg-color);
+  font-size: 2.5rem;
+}
+
+.bulk-content p {
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.bulk-bg-icon {
+  position: absolute;
+  right: -50px;
+  bottom: -50px;
+  width: 300px;
+  height: 300px;
+  background-color: var(--success);
+  border-radius: 50%;
+  opacity: 0.2;
+  z-index: 1;
+}
+
+.btn-secondary {
+  display: inline-block;
+  background-color: var(--bg-color);
+  color: var(--primary);
+  padding: 0.75rem 2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+.btn-secondary:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .bulk-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+}

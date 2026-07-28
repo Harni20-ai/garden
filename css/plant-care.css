@@ -1,0 +1,288 @@
+/* PLANT CARE PAGE SPECIFIC STYLES */
+
+/* Section 1: Minimalist Left-aligned Hero */
+.care-hero {
+  padding: 6rem 2rem 0 2rem;
+  background-color: var(--bg-color);
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  min-height: 80vh;
+}
+
+.care-hero-content {
+  flex: 0 0 50%;
+  padding-right: 4rem;
+  z-index: 2;
+  align-self: center;
+  padding-bottom: 6rem;
+}
+
+.care-hero-content h1 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+}
+
+.care-hero-content p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+  max-width: 500px;
+}
+
+.care-hero-img-wrapper {
+  position: absolute;
+  top: 10%;
+  right: -5%;
+  width: 60%;
+  height: 90%;
+  z-index: 1;
+}
+
+.care-hero-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 40px 0 0 0;
+  box-shadow: -20px -20px 0 var(--secondary);
+}
+
+@media (max-width: 900px) {
+  .care-hero {
+    flex-direction: column;
+  }
+  .care-hero-content {
+    flex: 1;
+    padding-right: 0;
+  }
+  .care-hero-img-wrapper {
+    position: relative;
+    width: 100%;
+    right: 0;
+    height: 400px;
+    border-radius: 0;
+  }
+}
+
+/* Section 2: Horizontal Scrolling Cards (Watering Guide) */
+.watering-section {
+  padding: var(--section-padding);
+  background-color: var(--card-bg);
+}
+
+
+
+/* Section 3: Radial Diagram (Sunlight) */
+.sunlight-section {
+  padding: 8rem 2rem;
+  background-color: var(--primary);
+  color: var(--bg-color);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.radial-container {
+  position: relative;
+  width: 600px;
+  height: 600px;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 2px dashed rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center-circle {
+  width: 200px;
+  height: 200px;
+  background-color: var(--bg-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  text-align: center;
+  z-index: 2;
+  box-shadow: 0 0 40px rgba(0,0,0,0.3);
+}
+
+.radial-item {
+  position: absolute;
+  width: 200px;
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.radial-item:nth-child(2) { top: -20px; left: 50%; transform: translateX(-50%); }
+.radial-item:nth-child(3) { bottom: -20px; left: 50%; transform: translateX(-50%); }
+.radial-item:nth-child(4) { left: -60px; top: 50%; transform: translateY(-50%); }
+.radial-item:nth-child(5) { right: -60px; top: 50%; transform: translateY(-50%); }
+
+.radial-item h4 {
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .radial-container {
+    width: 100%;
+    height: auto;
+    border: none;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .radial-item {
+    position: static;
+    transform: none !important;
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+/* Section 4: Step-by-Step Card List (Soil) */
+.soil-section {
+  padding: var(--section-padding);
+  background-color: var(--bg-color);
+}
+
+.step-list {
+  max-width: 800px;
+  margin: 4rem auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.step-card {
+  display: flex;
+  background-color: var(--card-bg);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.step-number {
+  background-color: var(--secondary);
+  color: #fff;
+  width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.step-content {
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex: 1;
+}
+
+
+
+@media (max-width: 600px) {
+  .step-card {
+    flex-direction: column;
+  }
+  .step-number {
+    width: 100%;
+    height: 60px;
+  }
+  .step-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Section 5: Alert Grid (Pests) */
+.pests-section {
+  padding: var(--section-padding);
+  background-color: var(--card-bg);
+}
+
+.alert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.alert-block {
+  padding: 2rem;
+  border-radius: 10px;
+  border-left: 5px solid var(--accent);
+  background-color: rgba(205, 118, 101, 0.1);
+}
+
+.alert-block.safe {
+  border-left-color: var(--success);
+  background-color: rgba(103, 146, 103, 0.1);
+}
+
+.alert-block h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .alert-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Section 6: Blockquote CTA (Expert Advice) */
+.expert-cta-section {
+  padding: 8rem 2rem;
+  background-image: url('https://loremflickr.com/1600/600/greenhouse,expert?random=40');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expert-cta-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(43, 89, 63, 0.85); /* Primary color overlay */
+}
+
+.cta-blockquote {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--bg-color);
+  max-width: 800px;
+}
+
+.cta-blockquote h2 {
+  font-size: 3rem;
+  color: var(--bg-color);
+  margin-bottom: 2rem;
+  line-height: 1.2;
+}
+
+.cta-blockquote p {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  opacity: 0.9;
+}

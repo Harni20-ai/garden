@@ -1,0 +1,253 @@
+/* SEASONAL GUIDE PAGE SPECIFIC STYLES */
+
+/* Section 1: Calendar-inspired Hero */
+.calendar-hero {
+  padding: 8rem 2rem;
+  background-color: var(--secondary);
+  color: var(--bg-color);
+  text-align: center;
+}
+
+.calendar-hero h1 {
+  font-size: clamp(3rem, 5vw, 5rem);
+  color: var(--bg-color);
+  margin-bottom: 1.5rem;
+}
+
+.hero-calendar-grid {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.hero-cal-box {
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.hero-cal-box span {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .hero-calendar-grid {
+    flex-wrap: wrap;
+  }
+}
+
+/* Section 2: Spring Planting (Pastel Blocks) */
+.spring-section {
+  padding: var(--section-padding);
+  background-color: #f2f7f4; /* Soft pastel green */
+}
+
+.pastel-blocks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.pastel-block {
+  background-color: #ffffff;
+  border-radius: 30px;
+  padding: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.pastel-block img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.pastel-block h3 {
+  color: #6a9c78; /* Soft green */
+}
+
+@media (max-width: 900px) {
+  .pastel-blocks { grid-template-columns: 1fr; }
+  .pastel-block { flex-direction: column; text-align: center; }
+}
+
+/* Section 3: Summer Care (High-contrast Grid) */
+.summer-section {
+  padding: var(--section-padding);
+  background-color: #fffdee; /* Warm bright yellow tint */
+}
+
+.high-contrast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0; /* Flush edges */
+  border: 4px solid var(--text-primary);
+  margin-top: 3rem;
+}
+
+.hc-box {
+  padding: 3rem;
+  border: 2px solid var(--text-primary);
+}
+
+.hc-img {
+  padding: 0;
+  border: 2px solid var(--text-primary);
+}
+.hc-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hc-box h3 {
+  font-size: 2rem;
+  color: #d96c00; /* Bright orange */
+  text-transform: uppercase;
+  font-family: var(--font-body);
+  font-weight: 900;
+}
+
+@media (max-width: 768px) {
+  .high-contrast-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Section 4: Autumn Preparation (Layered Image Layout) */
+.autumn-section {
+  padding: 8rem 2rem;
+  background-color: #8c5a45; /* Warm autumn brown */
+  color: #fff;
+  overflow: hidden;
+}
+
+.autumn-layered {
+  display: flex;
+  align-items: center;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  position: relative;
+}
+
+.autumn-text {
+  width: 50%;
+  position: relative;
+  z-index: 2;
+  padding-right: 4rem;
+}
+
+.autumn-text h2 {
+  color: #f4d3b6;
+  font-size: 3rem;
+}
+
+.autumn-img-wrapper {
+  width: 60%;
+  position: absolute;
+  right: 0;
+  z-index: 1;
+}
+
+.autumn-img-wrapper img {
+  border-radius: 20px;
+  box-shadow: -30px 30px 0 rgba(0,0,0,0.2);
+}
+
+@media (max-width: 900px) {
+  .autumn-layered { flex-direction: column; }
+  .autumn-text { width: 100%; padding: 0 0 3rem 0; text-align: center; }
+  .autumn-img-wrapper { position: relative; width: 100%; }
+}
+
+/* Section 5: Winter Protection (Frosted Glassmorphism) */
+.winter-section {
+  padding: 8rem 2rem;
+  background-image: url('https://loremflickr.com/800/600/winter,indoor,plant?random=47');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 4rem;
+  border-radius: 30px;
+  max-width: 800px;
+  text-align: center;
+  color: #1a3c40; /* Deep winter blue */
+}
+
+.glass-panel h2 {
+  color: #1a3c40;
+}
+
+/* Section 6: Monthly Calendar (Interactive Table) */
+.monthly-calendar-section {
+  padding: var(--section-padding);
+  background-color: var(--card-bg);
+}
+
+.calendar-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 3rem;
+}
+
+.calendar-table th, .calendar-table td {
+  border: 1px solid var(--border-color);
+  padding: 1.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.calendar-table th {
+  background-color: var(--bg-color);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--primary);
+  width: 16.66%; /* 6 columns layout conceptually, or 3 months per row */
+}
+
+.calendar-month {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.calendar-table td:hover {
+  background-color: var(--bg-color);
+  transition: background-color 0.3s ease;
+}
+
+@media (max-width: 900px) {
+  .calendar-table, .calendar-table tbody, .calendar-table tr, .calendar-table td {
+    display: block;
+    width: 100%;
+  }
+  .calendar-table td {
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+}

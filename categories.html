@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse our categories of flower pots, plants, gardening tools, and decor.">
+  <title>Categories - Flora & Clay</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/categories.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo-container">
+        <img src="images/logo.png" alt="Brand Logo">
+        <span>Flora & Clay</span>
+      </a>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+            <div class="dropdown-menu">
+              <a href="index.html" class="dropdown-item">Home 1</a>
+              <a href="index2.html" class="dropdown-item">Home 2</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="categories.html" class="nav-link active">Categories</a></li>
+          <li class="nav-item"><a href="plant-care.html" class="nav-link">Plant Care</a></li>
+          <li class="nav-item"><a href="seasonal-guide.html" class="nav-link">Seasonal Guide</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-toggles">
+          <button id="themeToggle" class="toggle-btn" aria-label="Toggle Dark/Light Mode">Theme</button>
+          <button id="dirToggle" class="toggle-btn" aria-label="Toggle RTL/LTR">LTR</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: SOFT-CORNERED HERO -->
+    <section class="category-hero">
+      <div class="hero-soft-container">
+        <h1>Explore Collections</h1>
+        <img src="images/home_hero.png" alt="Garden Collection Overview" class="hero-soft-img">
+      </div>
+    </section>
+
+    <!-- SECTION 2: OVERLAPPING TEXT BOXES (CERAMIC & CLAY) -->
+    <section class="overlap-section">
+      <div class="overlap-container">
+        <img src="images/home_cat_clay.png" alt="Ceramic and Clay Pots" class="overlap-img">
+        <div class="overlap-text">
+          <h2>Ceramic & Clay Pots</h2>
+          <p>From minimalist matte ceramics to rustic, hand-thrown terracotta, our planters are designed to complement any interior style while providing the perfect home for your plants.</p>
+          <a href="shop.html" class="btn-primary" style="margin-top: 2rem;">Shop Planters</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ALTERNATING DIAGONAL SPLIT (PLANTS) -->
+    <section class="diagonal-section">
+      <div class="container">
+        <div class="diag-row">
+          <div class="diag-img-wrapper">
+            <img src="images/Indoor Plants.webp" alt="Indoor Plants">
+          </div>
+          <div class="diag-text">
+            <h2>Indoor Plants</h2>
+            <p>Air-purifying, lush, and low-maintenance. Bring the serenity of nature inside with our curated selection of tropicals, succulents, and ferns.</p>
+            <a href="shop.html" class="btn-primary" style="background: var(--bg-color); color: var(--primary); margin-top: 1.5rem;">Shop Indoor</a>
+          </div>
+        </div>
+        
+        <div class="diag-row reverse">
+          <div class="diag-img-wrapper">
+            <img src="images/home_eco.png" alt="Outdoor Plants">
+          </div>
+          <div class="diag-text">
+            <h2>Outdoor Plants</h2>
+            <p>Hardy shrubs, vibrant flowering perennials, and structural statement plants ready to transform your patio or garden bed.</p>
+            <a href="shop.html" class="btn-primary" style="background: var(--bg-color); color: var(--primary); margin-top: 1.5rem;">Shop Outdoor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CARD LAYOUT WITH LIFT (TOOLS & SOIL) -->
+    <section class="tools-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <h2>Tools & Essentials</h2>
+          <p>Everything you need to get your hands dirty.</p>
+        </div>
+        <div class="lift-grid">
+          <div class="lift-card">
+            <img src="images/Hand Tools.webp" alt="Gardening Tools">
+            <h3>Hand Tools</h3>
+            <p>Forged steel trowels, pruners, and forks built for longevity.</p>
+          </div>
+          <div class="lift-card">
+            <img src="images/OIP (1).webp" alt="Soil and Compost">
+            <h3>Soil & Compost</h3>
+            <p>Nutrient-rich organic mixes tailored for specific plant types.</p>
+          </div>
+          <div class="lift-card">
+            <img src="images/OIP.webp" alt="Seeds">
+            <h3>Seeds</h3>
+            <p>Heirloom and organic seeds to start your garden from scratch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PREMIUM DECOR SHOWCASE -->
+    <section class="decor-showcase-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+          <h2>Decor & Accessories</h2>
+          <p>Elevate your space with our curated collection of artisanal pieces.</p>
+        </div>
+        <div class="decor-bento-grid">
+          <div class="decor-card feature-card">
+            <img src="images/decor 1.webp" alt="Garden Decor">
+            <div class="decor-overlay">
+              <div class="decor-content">
+                <h3>Botanical Styling</h3>
+                <a href="shop.html" class="decor-link">Explore Collection <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="decor-card wide-card">
+            <img src="images/decor 4.webp" alt="Watering Can">
+            <div class="decor-overlay">
+              <div class="decor-content">
+                <h3>Essential Tools</h3>
+                <a href="shop.html" class="decor-link">Shop Essentials <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="decor-card standard-card">
+            <img src="images/decor 2.webp" alt="Plant Stand">
+            <div class="decor-overlay">
+              <div class="decor-content">
+                <h3>Plant Stands</h3>
+                <a href="shop.html" class="decor-link">View Stands <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="decor-card standard-card">
+            <img src="images/decor 3.webp" alt="Macrame">
+            <div class="decor-overlay">
+              <div class="decor-content">
+                <h3>Macrame Hangers</h3>
+                <a href="shop.html" class="decor-link">Shop Macrame <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SEASONAL PARALLAX BANNER -->
+    <section class="parallax-banner">
+      <div class="parallax-content">
+        <h2>Spring Refresh Collection</h2>
+        <p style="font-size: 1.25rem; margin-bottom: 2rem;">Vibrant new planters and fresh arrivals to kickstart the season.</p>
+        <a href="shop.html" class="btn-primary">View Collection</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="logo-container" style="color: var(--bg-color); margin-bottom: 1rem;">
+          <img src="images/logo.png" alt="Brand Logo" style="filter: brightness(0) invert(1);">
+          <span>Flora & Clay</span>
+        </a>
+        <p style="opacity: 0.8; font-size: 0.95rem;">Premium gardening supplies and elegant planters for modern living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="categories.html">Flower Pots</a></li>
+          <li><a href="categories.html">Gardening Tools</a></li>
+          <li><a href="categories.html">Soil & Compost</a></li>
+          <li><a href="categories.html">Seeds & Fertilisers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Flora & Clay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

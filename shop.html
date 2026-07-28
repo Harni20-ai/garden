@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop premium flower pots, ceramic planters, and gardening tools.">
+  <title>Shop - Flora & Clay</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo-container">
+        <img src="images/logo.png" alt="Brand Logo">
+        <span>Flora & Clay</span>
+      </a>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+            <div class="dropdown-menu">
+              <a href="index.html" class="dropdown-item">Home 1</a>
+              <a href="index2.html" class="dropdown-item">Home 2</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link active">Shop</a></li>
+          <li class="nav-item"><a href="categories.html" class="nav-link">Categories</a></li>
+          <li class="nav-item"><a href="plant-care.html" class="nav-link">Plant Care</a></li>
+          <li class="nav-item"><a href="seasonal-guide.html" class="nav-link">Seasonal Guide</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-toggles">
+          <button id="themeToggle" class="toggle-btn" aria-label="Toggle Dark/Light Mode">Theme</button>
+          <button id="dirToggle" class="toggle-btn" aria-label="Toggle RTL/LTR">LTR</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO FULL-WIDTH -->
+    <section class="shop-hero">
+      <div>
+        <h1>Curated For Growth</h1>
+        <p>Explore our exclusive collection of premium planters and sustainable gardening supplies.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FILTERS & CATEGORIES SIDEBAR -->
+    <section class="shop-catalog-section">
+      <div class="shop-container">
+        <aside class="shop-sidebar">
+          <div class="sidebar-widget">
+            <h4>Categories</h4>
+            <ul class="filter-list">
+              <li><label><input type="checkbox"> Ceramic Pots</label></li>
+              <li><label><input type="checkbox"> Terracotta</label></li>
+              <li><label><input type="checkbox"> Indoor Plants</label></li>
+              <li><label><input type="checkbox"> Gardening Tools</label></li>
+              <li><label><input type="checkbox"> Soil & Fertilisers</label></li>
+            </ul>
+          </div>
+          <div class="sidebar-widget">
+            <h4>Price Range</h4>
+            <ul class="filter-list">
+              <li><label><input type="radio" name="price"> Under $25</label></li>
+              <li><label><input type="radio" name="price"> $25 - $50</label></li>
+              <li><label><input type="radio" name="price"> $50 - $100</label></li>
+              <li><label><input type="radio" name="price"> Over $100</label></li>
+            </ul>
+          </div>
+        </aside>
+
+        <div class="shop-grid">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/OIP.webp" alt="Ceramic Pot">
+            </div>
+            <div class="product-info">
+              <h5>Glazed Nordic Planter</h5>
+              <span class="price">$45.00</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/black pot.jpg" alt="Ceramic Pot">
+            </div>
+            <div class="product-info">
+              <h5>Matte Black Cylinder</h5>
+              <span class="price">$55.00</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/OIP.jpeg" alt="Clay Pot">
+            </div>
+            <div class="product-info">
+              <h5>Artisan Terracotta Bowl</h5>
+              <span class="price">$38.00</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/Monstera Deliciosa.webp" alt="Indoor Plant">
+            </div>
+            <div class="product-info">
+              <h5>Monstera Deliciosa</h5>
+              <span class="price">$65.00</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/th.jpeg" alt="Garden Tool">
+            </div>
+            <div class="product-info">
+              <h5>Forged Steel Pruners</h5>
+              <span class="price">$42.00</span>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <img src="images/OIP (1).webp" alt="Organic Soil">
+            </div>
+            <div class="product-info">
+              <h5>Premium Potting Mix</h5>
+              <span class="price">$24.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PREMIUM PLANTERS FLOATING CARDS -->
+    <section class="premium-floating-section">
+      <h2>The Luxury Collection</h2>
+      <div class="floating-cards-wrapper">
+        <div class="floating-card">
+          <img src="images/onyx-pedestal.svg" alt="Luxury Planter">
+          <h3>The Onyx Pedestal</h3>
+          <p>Hand-carved marble aesthetic for grand entryways.</p>
+          <p style="color: var(--accent); font-weight: bold; margin-top: 1rem;">$210.00</p>
+        </div>
+        <div class="floating-card">
+          <img src="images/brass-flute.svg" alt="Luxury Planter">
+          <h3>The Brass Flute</h3>
+          <p>Solid brushed brass standing planter with exquisite detail.</p>
+          <p style="color: var(--accent); font-weight: bold; margin-top: 1rem;">$185.00</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: GARDENING ESSENTIALS MULTI-COLUMN CATALOG -->
+    <section class="essentials-catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <h2>Everyday Essentials</h2>
+        </div>
+        <div class="catalog-columns">
+          <div class="catalog-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="80" height="80" style="border-radius:10px;">
+              <rect width="150" height="150" fill="#f4f1ea"/>
+              <path d="M45,100 C45,70 50,60 65,60 C75,60 75,45 80,45 C85,45 85,60 95,60 C110,60 115,70 115,100 C115,120 100,130 80,130 C60,130 45,120 45,100 Z" fill="#b08d6a" stroke="#8b6845" stroke-width="3"/>
+              <path d="M55,65 L60,40 C62,35 68,35 70,40 L70,60 M85,60 L90,40 C92,35 98,35 100,40 L95,65" fill="none" stroke="#8b6845" stroke-width="4" stroke-linecap="round"/>
+              <rect x="65" y="115" width="30" height="15" rx="5" fill="#8b6845"/>
+            </svg>
+            <div class="catalog-item-info">
+              <h5>Leather Garden Gloves</h5>
+              <span class="price">$28.00</span>
+            </div>
+          </div>
+          <div class="catalog-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="80" height="80" style="border-radius:10px;">
+              <rect width="150" height="150" fill="#e9f2ee"/>
+              <path d="M75,120 L45,120 L50,70 L80,70 Z" fill="#d97757" stroke="#b35439" stroke-width="3"/>
+              <path d="M48,80 C30,80 25,100 45,105" fill="none" stroke="#b35439" stroke-width="4" stroke-linecap="round"/>
+              <path d="M78,90 L110,60 L115,65" fill="none" stroke="#b35439" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="118" cy="62" rx="4" ry="10" fill="#f4f1ea" stroke="#b35439" stroke-width="2" transform="rotate(45 118 62)"/>
+              <path d="M55,60 C65,45 75,70 80,70" fill="none" stroke="#b35439" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <div class="catalog-item-info">
+              <h5>Copper Watering Can</h5>
+              <span class="price">$45.00</span>
+            </div>
+          </div>
+          <div class="catalog-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="80" height="80" style="border-radius:10px;">
+              <rect width="150" height="150" fill="#fcf9f2"/>
+              <rect x="55" y="60" width="40" height="60" rx="5" fill="#4a7c59" stroke="#2b593f" stroke-width="3"/>
+              <path d="M65,60 L65,40 L85,40 L85,60 Z" fill="#fff" stroke="#2b593f" stroke-width="3"/>
+              <rect x="60" y="30" width="30" height="10" rx="2" fill="#d97757"/>
+              <rect x="65" y="80" width="20" height="25" fill="#f4f1ea"/>
+              <path d="M70,85 C75,80 75,95 80,90" fill="none" stroke="#4a7c59" stroke-width="2"/>
+            </svg>
+            <div class="catalog-item-info">
+              <h5>Organic Liquid Fertilizer</h5>
+              <span class="price">$18.00</span>
+            </div>
+          </div>
+          <div class="catalog-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="80" height="80" style="border-radius:10px;">
+              <rect width="150" height="150" fill="#f2f7f4"/>
+              <path d="M75,30 C65,50 65,80 75,90 C85,80 85,50 75,30 Z" fill="#88929e" stroke="#5a636e" stroke-width="3"/>
+              <path d="M75,90 L75,105" fill="none" stroke="#5a636e" stroke-width="5"/>
+              <rect x="68" y="105" width="14" height="35" rx="5" fill="#c49a6c" stroke="#8b6845" stroke-width="3"/>
+            </svg>
+            <div class="catalog-item-info">
+              <h5>Ergonomic Hand Trowel</h5>
+              <span class="price">$22.00</span>
+            </div>
+          </div>
+          <div class="catalog-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="80" height="80" style="border-radius:10px;">
+              <rect width="150" height="150" fill="#fffdee"/>
+              <circle cx="75" cy="90" r="30" fill="rgba(74, 124, 89, 0.2)" stroke="#4a7c59" stroke-width="3"/>
+              <path d="M65,60 L85,60 L80,35 L70,35 Z" fill="#88929e" stroke="#5a636e" stroke-width="2"/>
+              <rect x="70" y="25" width="10" height="10" fill="#c49a6c"/>
+              <path d="M80,45 L105,45" fill="none" stroke="#5a636e" stroke-width="4" stroke-linecap="round"/>
+              <path d="M65,45 L50,45 M50,45 L40,55" fill="none" stroke="#5a636e" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <div class="catalog-item-info">
+              <h5>Glass Plant Mister</h5>
+              <span class="price">$16.00</span>
+            </div>
+          </div>
+          <div class="catalog-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="80" height="80" style="border-radius:10px;">
+              <rect width="150" height="150" fill="#f9f9f9"/>
+              <rect x="40" y="70" width="70" height="10" fill="#c49a6c" stroke="#8b6845" stroke-width="2"/>
+              <rect x="50" y="80" width="8" height="50" fill="#b08d6a" stroke="#8b6845" stroke-width="2"/>
+              <rect x="92" y="80" width="8" height="50" fill="#b08d6a" stroke="#8b6845" stroke-width="2"/>
+              <path d="M45,70 L50,30 L100,30 L105,70 Z" fill="#4a7c59" stroke="#2b593f" stroke-width="2"/>
+              <path d="M55,30 C50,15 65,10 75,20 C85,10 100,15 95,30" fill="#3a6649"/>
+            </svg>
+            <div class="catalog-item-info">
+              <h5>Wooden Plant Stand</h5>
+              <span class="price">$35.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FEATURED PRODUCT 60/40 ASYMMETRICAL SPLIT -->
+    <section class="featured-split-section">
+      <div class="featured-img-60">
+        <img src="images/olive-tree.svg" alt="Featured Olive Tree">
+      </div>
+      <div class="featured-text-40">
+        <h2>Indoor Olive Tree</h2>
+        <div class="price-tag">$145.00</div>
+        <p style="opacity: 0.9; margin-bottom: 2rem;">Bring a touch of the Mediterranean indoors. Our premium olive trees are nurtured for indoor environments and come pre-potted in a custom terracotta planter.</p>
+        <div>
+          <a href="#" class="btn-primary" style="background-color: var(--bg-color); color: var(--primary);">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: MINIMAL CENTERED BULK ORDER -->
+    <section class="minimal-centered-section">
+      <div class="minimal-wrapper">
+        <h2>Need a larger quantity?</h2>
+        <p>Whether you're opening a café or landscaping a commercial estate, we offer tailored bulk pricing for professionals.</p>
+        <a href="contact.html" class="btn-primary" style="border: 2px solid var(--primary); background: transparent; color: var(--primary);">Contact Wholesale Team</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="logo-container" style="color: var(--bg-color); margin-bottom: 1rem;">
+          <img src="images/logo.png" alt="Brand Logo" style="filter: brightness(0) invert(1);">
+          <span>Flora & Clay</span>
+        </a>
+        <p style="opacity: 0.8; font-size: 0.95rem;">Premium gardening supplies and elegant planters for modern living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="categories.html">Flower Pots</a></li>
+          <li><a href="categories.html">Gardening Tools</a></li>
+          <li><a href="categories.html">Soil & Compost</a></li>
+          <li><a href="categories.html">Seeds & Fertilisers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Flora & Clay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

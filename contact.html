@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Flora & Clay for gardening advice, order support, and bulk landscaping requests.">
+  <title>Contact - Flora & Clay</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo-container">
+        <img src="images/logo.png" alt="Brand Logo">
+        <span>Flora & Clay</span>
+      </a>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+            <div class="dropdown-menu">
+              <a href="index.html" class="dropdown-item">Home 1</a>
+              <a href="index2.html" class="dropdown-item">Home 2</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="categories.html" class="nav-link">Categories</a></li>
+          <li class="nav-item"><a href="plant-care.html" class="nav-link">Plant Care</a></li>
+          <li class="nav-item"><a href="seasonal-guide.html" class="nav-link">Seasonal Guide</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <div class="nav-toggles">
+          <button id="themeToggle" class="toggle-btn" aria-label="Toggle Dark/Light Mode">Theme</button>
+          <button id="dirToggle" class="toggle-btn" aria-label="Toggle RTL/LTR">LTR</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: SPLIT MAP & TEXT HERO -->
+    <section class="contact-hero">
+      <div class="contact-text-half">
+        <h1>Let's Connect</h1>
+        <p>Whether you have a question about a recent order, need plant care advice, or want to discuss a large commercial project, our team is here to help.</p>
+      </div>
+      <div class="contact-map-half">
+        <!-- Background map image applied via CSS -->
+      </div>
+    </section>
+
+    <!-- SECTION 2: FLOATING ICON BOXES -->
+    <section class="info-boxes-section">
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Visit Us</h3>
+          <p>123 Botanical Way<br>Portland, OR 97201</p>
+        </div>
+        <div class="info-box">
+          <h3>Call Us</h3>
+          <p>(555) 123-4567<br>Mon-Fri, 9am - 6pm</p>
+        </div>
+        <div class="info-box">
+          <h3>Email Us</h3>
+          <p>hello@floraandclay.com<br>Response within 24hrs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: GENERAL ENQUIRY TWO-COLUMN FORM -->
+    <section class="general-form-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <h2>Send a Message</h2>
+        </div>
+        <div class="form-wrapper">
+          <form action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="Jane">
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Doe">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="jane@example.com">
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="Order Inquiry">
+              </div>
+              <div class="form-group full-width">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="How can we help you today?"></textarea>
+              </div>
+              <div class="form-group full-width" style="align-items: flex-start;">
+                <button type="submit" class="btn-primary">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: BULK LANDSCAPER WIDE FORM -->
+    <section class="bulk-form-section">
+      <div class="bulk-form-container">
+        <h2>Commercial & Landscaper Bulk Order Enquiry</h2>
+        <form action="#" method="POST" class="bulk-form">
+          <div class="bulk-grid">
+            <div>
+              <input type="text" placeholder="Company Name *" required>
+            </div>
+            <div>
+              <input type="text" placeholder="Contact Person *" required>
+            </div>
+            <div>
+              <input type="email" placeholder="Business Email *" required>
+            </div>
+            <div>
+              <input type="tel" placeholder="Phone Number *" required>
+            </div>
+            <div>
+              <select required>
+                <option value="" disabled selected>Business Type *</option>
+                <option value="landscape">Landscaper / Architect</option>
+                <option value="retail">Retail / Garden Center</option>
+                <option value="office">Corporate Office</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <input type="date" placeholder="Preferred Delivery Date">
+            </div>
+            <div class="bulk-full">
+              <input type="text" placeholder="Delivery Location (City, State) *" required>
+            </div>
+            <div class="bulk-full">
+              <textarea rows="4" placeholder="Products Required & Estimated Quantity (e.g., 50x Terracotta 12-inch pots) *" required></textarea>
+            </div>
+          </div>
+          <div style="text-align: center;">
+            <button type="submit" class="btn-primary" style="background-color: var(--bg-color); color: var(--secondary);">Request Bulk Quote</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FAQ DROPDOWN ACCORDION -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-container">
+          <div class="faq-item">
+            <div class="faq-question">Do you ship live plants nationwide? <span>+</span></div>
+            <div class="faq-answer">
+              <p>Yes! We use specialized, temperature-controlled eco-packaging to ensure your plants arrive healthy anywhere in the contiguous United States.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">What is your return policy for ceramic pots? <span>+</span></div>
+            <div class="faq-answer">
+              <p>We accept returns on undamaged, unused pots within 30 days of delivery. Return shipping costs apply unless the item arrived damaged.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">Can I pick up my bulk order in-store? <span>+</span></div>
+            <div class="faq-answer">
+              <p>Yes, local pickup is available at our Portland warehouse for all bulk orders. Please select 'Local Pickup' at checkout.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: STORE LOCATIONS SIDE-BY-SIDE -->
+    <section class="locations-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <h2>Our Retail Locations</h2>
+        </div>
+        <div class="locations-grid">
+          <div class="location-card">
+            <div class="loc-img">
+              <img src="https://loremflickr.com/500/400/storefront,plant?random=49" alt="Portland Flagship">
+            </div>
+            <div class="loc-info">
+              <h4>Portland Flagship</h4>
+              <p>123 Botanical Way<br>Portland, OR 97201</p>
+              <p style="margin-top: 1rem; opacity: 0.8;">Open Daily: 9am - 6pm</p>
+            </div>
+          </div>
+          <div class="location-card">
+            <div class="loc-img">
+              <img src="https://loremflickr.com/500/400/greenhouse?random=50" alt="Seattle Greenhouse">
+            </div>
+            <div class="loc-info">
+              <h4>Seattle Greenhouse</h4>
+              <p>880 Evergreen Terrace<br>Seattle, WA 98104</p>
+              <p style="margin-top: 1rem; opacity: 0.8;">Mon-Sat: 10am - 5pm</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="logo-container" style="color: var(--bg-color); margin-bottom: 1rem;">
+          <img src="images/logo.png" alt="Brand Logo" style="filter: brightness(0) invert(1);">
+          <span>Flora & Clay</span>
+        </a>
+        <p style="opacity: 0.8; font-size: 0.95rem;">Premium gardening supplies and elegant planters for modern living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="categories.html">Flower Pots</a></li>
+          <li><a href="categories.html">Gardening Tools</a></li>
+          <li><a href="categories.html">Soil & Compost</a></li>
+          <li><a href="categories.html">Seeds & Fertilisers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Flora & Clay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

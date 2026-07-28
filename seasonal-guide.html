@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seasonal planting and care guide for year-round gardening success.">
+  <title>Seasonal Guide - Flora & Clay</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/seasonal-guide.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="nav-container">
+      <a href="index.html" class="logo-container">
+        <img src="images/logo.png" alt="Brand Logo">
+        <span>Flora & Clay</span>
+      </a>
+      
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        &#9776;
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+            <div class="dropdown-menu">
+              <a href="index.html" class="dropdown-item">Home 1</a>
+              <a href="index2.html" class="dropdown-item">Home 2</a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="categories.html" class="nav-link">Categories</a></li>
+          <li class="nav-item"><a href="plant-care.html" class="nav-link">Plant Care</a></li>
+          <li class="nav-item"><a href="seasonal-guide.html" class="nav-link active">Seasonal Guide</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-toggles">
+          <button id="themeToggle" class="toggle-btn" aria-label="Toggle Dark/Light Mode">Theme</button>
+          <button id="dirToggle" class="toggle-btn" aria-label="Toggle RTL/LTR">LTR</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: CALENDAR HERO -->
+    <section class="calendar-hero">
+      <div class="container">
+        <h1>A Year in the Garden</h1>
+        <p style="font-size: 1.25rem; opacity: 0.9; max-width: 600px; margin: 0 auto;">Timing is everything. Discover exactly what your plants need as the seasons change.</p>
+        
+        <div class="hero-calendar-grid">
+          <div class="hero-cal-box"><span>MAR</span>01</div>
+          <div class="hero-cal-box"><span>JUN</span>01</div>
+          <div class="hero-cal-box"><span>SEP</span>01</div>
+          <div class="hero-cal-box"><span>DEC</span>01</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SPRING (PASTEL BLOCKS) -->
+    <section class="spring-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <h2 style="color: #4a7c59;">Spring: The Awakening</h2>
+          <p>Time to repot, propagate, and prepare for rapid growth.</p>
+        </div>
+        <div class="pastel-blocks">
+          <div class="pastel-block">
+            <img src="images/repotting.png" alt="Spring Blooms">
+            <div>
+              <h3>Repotting</h3>
+              <p>As daylight increases, plants wake up from dormancy. It's the perfect time to move root-bound plants into larger pots.</p>
+            </div>
+          </div>
+          <div class="pastel-block">
+            <img src="images/fertilizing.png" alt="Fertilizing">
+            <div>
+              <h3>Fertilizing</h3>
+              <p>Resume your feeding schedule. Start with a half-strength organic liquid fertilizer every two weeks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SUMMER (HIGH CONTRAST GRID) -->
+    <section class="summer-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 style="color: #d96c00;">Summer: Peak Growth</h2>
+        </div>
+        <div class="high-contrast-grid">
+          <div class="hc-box">
+            <h3>Hydration</h3>
+            <p>High temperatures mean high evaporation. Check soil moisture frequently. Outdoor pots may need watering daily during heat waves.</p>
+          </div>
+          <div class="hc-img">
+            <img src="images/hydration.png" alt="Summer sun">
+          </div>
+          <div class="hc-img">
+            <img src="images/sun-protection.png" alt="Watering in summer">
+          </div>
+          <div class="hc-box">
+            <h3>Sun Protection</h3>
+            <p>Even sun-loving plants can get scorched. Move sensitive indoor plants slightly away from south-facing windows during peak afternoon heat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: AUTUMN (LAYERED LAYOUT) -->
+    <section class="autumn-section">
+      <div class="autumn-layered">
+        <div class="autumn-text">
+          <h2>Autumn: Winding Down</h2>
+          <p style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 1.5rem;">As the days shorten, growth slows. It’s time to prepare your plants for their winter rest.</p>
+          <ul style="list-style-type: disc; padding-left: 1.5rem; line-height: 1.8;">
+            <li>Bring outdoor tropicals inside before the first frost.</li>
+            <li>Gradually reduce watering frequency.</li>
+            <li>Stop fertilizing to prevent weak new growth.</li>
+            <li>Prune dead or yellowing leaves.</li>
+          </ul>
+        </div>
+        <div class="autumn-img-wrapper">
+          <img src="https://loremflickr.com/800/600/autumn,leaves,pot?random=46" alt="Autumn garden prep">
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: WINTER (GLASSMORPHISM) -->
+    <section class="winter-section">
+      <div class="glass-panel">
+        <h2>Winter: Dormancy & Care</h2>
+        <p style="font-size: 1.1rem; margin-top: 1rem; margin-bottom: 2rem; font-weight: 500;">During winter, plants rest. Your care routine should rest, too.</p>
+        <div style="display: flex; gap: 2rem; text-align: left;">
+          <div>
+            <h4 style="color: #1a3c40;">Drafts & Heat</h4>
+            <p>Keep plants away from cold window drafts and hot air from radiators, which can crisp their leaves.</p>
+          </div>
+          <div>
+            <h4 style="color: #1a3c40;">Humidity</h4>
+            <p>Indoor heating dries the air. Group plants together or use a humidifier to maintain 50%+ humidity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: MONTHLY CALENDAR TABLE -->
+    <section class="monthly-calendar-section">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <h2>Gardener's Checklist</h2>
+        </div>
+        <table class="calendar-table">
+          <tbody>
+            <tr>
+              <td>
+                <span class="calendar-month">January</span>
+                Monitor for pests hiding indoors. Mist tropicals.
+              </td>
+              <td>
+                <span class="calendar-month">February</span>
+                Start seeds indoors for spring vegetables.
+              </td>
+              <td>
+                <span class="calendar-month">March</span>
+                Repot rootbound plants. Resume light feeding.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <span class="calendar-month">April</span>
+                Move hardy plants outdoors after last frost.
+              </td>
+              <td>
+                <span class="calendar-month">May</span>
+                Peak planting season. Feed every two weeks.
+              </td>
+              <td>
+                <span class="calendar-month">June</span>
+                Monitor outdoor watering daily. Pinch herbs to encourage bushiness.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <a href="index.html" class="logo-container" style="color: var(--bg-color); margin-bottom: 1rem;">
+          <img src="images/logo.png" alt="Brand Logo" style="filter: brightness(0) invert(1);">
+          <span>Flora & Clay</span>
+        </a>
+        <p style="opacity: 0.8; font-size: 0.95rem;">Premium gardening supplies and elegant planters for modern living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="categories.html">Flower Pots</a></li>
+          <li><a href="categories.html">Gardening Tools</a></li>
+          <li><a href="categories.html">Soil & Compost</a></li>
+          <li><a href="categories.html">Seeds & Fertilisers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Flora & Clay. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
