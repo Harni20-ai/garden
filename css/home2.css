@@ -13,7 +13,7 @@
   justify-content: center;
   text-align: center;
   color: #fff;
-  padding: 0 2rem;
+  padding: 0 var(--page-padding-x);
 }
 
 .hero-full-content {
@@ -82,10 +82,11 @@
 
 .featured-bento-card {
   position: relative;
-  border-radius: 20px;
+  border-radius: 24px;
   overflow: hidden;
   cursor: pointer;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
 .featured-bento-card img {
@@ -162,7 +163,7 @@
 
 /* Section 3: Value Proposition / Banner */
 .value-prop-section {
-  padding: 6rem 2rem;
+  padding: 6rem var(--page-padding-x);
   background-color: var(--primary);
   color: var(--bg-color);
   text-align: center;
@@ -196,7 +197,7 @@
 
 /* Section 4: Newsletter */
 .newsletter-section {
-  padding: 8rem 2rem;
+  padding: 6rem var(--page-padding-x);
   background-color: var(--card-bg);
   text-align: center;
   position: relative;
@@ -220,7 +221,7 @@
 
 .newsletter-form input {
   flex: 1;
-  padding: 1.2rem 2rem;
+  padding:  var(--page-padding-x);
   border: none;
   outline: none;
   font-size: 1rem;
@@ -232,7 +233,7 @@
   background: var(--primary);
   color: #fff;
   border: none;
-  padding: 0 2rem;
+  padding: 0 var(--page-padding-x);
   cursor: pointer;
   font-family: var(--font-heading);
   text-transform: uppercase;
@@ -260,7 +261,7 @@
 
 /* Section 5: Trending Plants */
 .trending-section {
-  padding: 6rem 2rem;
+  padding: 6rem var(--page-padding-x);
   background-color: var(--card-bg);
 }
 
@@ -274,14 +275,15 @@
 
 .product-card {
   background: var(--bg-color);
-  border-radius: 15px;
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.03);
-  transition: transform 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .product-card:hover {
-  transform: translateY(-10px);
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
 }
 
 .product-img-wrapper {
@@ -326,7 +328,7 @@
 
 /* Section 6: Journal */
 .journal-section {
-  padding: 6rem 2rem;
+  padding: 6rem var(--page-padding-x);
   background-color: var(--bg-color);
 }
 
@@ -341,15 +343,17 @@
 .journal-card {
   display: flex;
   background: var(--card-bg);
-  border-radius: 15px;
+  border-radius: 20px;
   overflow: hidden;
   text-decoration: none;
   color: var(--text-primary);
-  transition: box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
 .journal-card:hover {
-  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
 }
 
 .journal-img {

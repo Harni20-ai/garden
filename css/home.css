@@ -13,7 +13,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 4rem 10%;
+  padding: 4rem var(--page-padding-x);
 }
 
 .hero-content h1 {
@@ -74,17 +74,18 @@
 .bento-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(2, 250px);
-  gap: 1.5rem;
+  grid-template-rows: repeat(2, 280px);
+  gap: 2rem;
 }
 
 .bento-card {
   position: relative;
-  border-radius: 20px;
+  border-radius: 24px;
   overflow: hidden;
   text-decoration: none;
   background-color: var(--card-bg);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
 }
 
 .bento-card img {
@@ -113,8 +114,8 @@
 }
 
 .bento-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
 }
 
 .bento-card:hover img {
@@ -165,16 +166,18 @@
 }
 
 .carousel-item {
-  min-width: 300px;
+  min-width: 320px;
   flex: 0 0 auto;
   background-color: var(--bg-color);
-  border-radius: 15px;
-  padding: 1.5rem;
+  border-radius: 20px;
+  padding: 2rem;
   text-align: center;
-  transition: box-shadow 0.3s ease;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
 }
 .carousel-item:hover {
-  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
 }
 
 .carousel-item img {
@@ -259,12 +262,17 @@
 
 .testi-card {
   background-color: var(--card-bg);
-  padding: 2.5rem;
-  border-radius: 15px;
+  padding: 3rem;
+  border-radius: 24px;
   border: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
   height: 100%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+  transition: var(--transition-smooth);
+}
+.testi-card:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
 }
 
 .stars {
@@ -359,7 +367,7 @@
   display: inline-block;
   background-color: var(--bg-color);
   color: var(--primary);
-  padding: 0.75rem 2rem;
+  padding:  var(--page-padding-x);
   border-radius: 30px;
   font-weight: 600;
   border: none;

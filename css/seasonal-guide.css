@@ -2,7 +2,7 @@
 
 /* Section 1: Calendar-inspired Hero */
 .calendar-hero {
-  padding: 8rem 2rem;
+  padding:  var(--page-padding-x);
   background-color: var(--secondary);
   color: var(--bg-color);
   text-align: center;
@@ -129,7 +129,7 @@
 
 /* Section 4: Autumn Preparation (Layered Image Layout) */
 .autumn-section {
-  padding: 8rem 2rem;
+  padding:  var(--page-padding-x);
   background-color: #8c5a45; /* Warm autumn brown */
   color: #fff;
   overflow: hidden;
@@ -175,7 +175,7 @@
 
 /* Section 5: Winter Protection (Frosted Glassmorphism) */
 .winter-section {
-  padding: 8rem 2rem;
+  padding:  var(--page-padding-x);
   background-image: url('https://loremflickr.com/800/600/winter,indoor,plant?random=47');
   background-size: cover;
   background-position: center;

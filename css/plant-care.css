@@ -2,7 +2,7 @@
 
 /* Section 1: Minimalist Left-aligned Hero */
 .care-hero {
-  padding: 6rem 2rem 0 2rem;
+  padding:  var(--page-padding-x) 0;
   background-color: var(--bg-color);
   display: flex;
   position: relative;
@@ -75,7 +75,7 @@
 
 /* Section 3: Radial Diagram (Sunlight) */
 .sunlight-section {
-  padding: 8rem 2rem;
+  padding:  var(--page-padding-x);
   background-color: var(--primary);
   color: var(--bg-color);
   text-align: center;
@@ -246,7 +246,7 @@
 
 /* Section 6: Blockquote CTA (Expert Advice) */
 .expert-cta-section {
-  padding: 8rem 2rem;
+  padding:  var(--page-padding-x);
   background-image: url('https://loremflickr.com/1600/600/greenhouse,expert?random=40');
   background-size: cover;
   background-position: center;
