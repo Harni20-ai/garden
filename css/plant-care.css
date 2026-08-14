@@ -11,11 +11,12 @@
 }
 
 .care-hero-content {
-  flex: 0 0 50%;
-  padding-right: 4rem;
+  flex: 0 0 45%;
+  padding-right: 2rem;
   z-index: 2;
   align-self: center;
   padding-bottom: 6rem;
+  text-align: center;
 }
 
 .care-hero-content h1 {
@@ -34,8 +35,8 @@
 .care-hero-img-wrapper {
   position: absolute;
   top: 10%;
-  right: -5%;
-  width: 60%;
+  right: 0;
+  width: 48%;
   height: 90%;
   z-index: 1;
 }
@@ -75,7 +76,7 @@
 
 /* Section 3: Radial Diagram (Sunlight) */
 .sunlight-section {
-  padding:  var(--page-padding-x);
+  padding: var(--section-padding) var(--page-padding-x);
   background-color: var(--primary);
   color: var(--bg-color);
   text-align: center;
@@ -87,7 +88,7 @@
   position: relative;
   width: 600px;
   height: 600px;
-  margin: 0 auto;
+  margin: 10rem auto;
   border-radius: 50%;
   border: 2px dashed rgba(255,255,255,0.2);
   display: flex;
@@ -122,10 +123,10 @@
   box-shadow: 0 10px 30px rgba(0,0,0,0.2);
 }
 
-.radial-item:nth-child(2) { top: -20px; left: 50%; transform: translateX(-50%); }
-.radial-item:nth-child(3) { bottom: -20px; left: 50%; transform: translateX(-50%); }
-.radial-item:nth-child(4) { left: -60px; top: 50%; transform: translateY(-50%); }
-.radial-item:nth-child(5) { right: -60px; top: 50%; transform: translateY(-50%); }
+.radial-item:nth-child(2) { top: -120px; left: 50%; transform: translateX(-50%); }
+.radial-item:nth-child(3) { bottom: -120px; left: 50%; transform: translateX(-50%); }
+.radial-item:nth-child(4) { left: -100px; top: 50%; transform: translateY(-50%); }
+.radial-item:nth-child(5) { right: -100px; top: 50%; transform: translateY(-50%); }
 
 .radial-item h4 {
   color: var(--accent);
@@ -247,24 +248,14 @@
 /* Section 6: Blockquote CTA (Expert Advice) */
 .expert-cta-section {
   padding:  var(--page-padding-x);
-  background-image: url('https://loremflickr.com/1600/600/greenhouse,expert?random=40');
-  background-size: cover;
-  background-position: center;
+  background-color: var(--accent);
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.expert-cta-section::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(43, 89, 63, 0.85); /* Primary color overlay */
-}
+/* Overlay removed as background image is removed */
 
 .cta-blockquote {
   position: relative;
